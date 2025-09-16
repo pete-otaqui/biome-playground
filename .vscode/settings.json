@@ -1,4 +1,10 @@
 {
-    "editor.formatOnSave": true,
-    "biome.lsp.trace.server": "verbose"
+	"editor.formatOnSave": true,
+	"biome.lsp.trace.server": "verbose",
+	"[javascript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	}
 }
